@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consciência Negra - Celebrando a História e Cultura Afro-Brasileira</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#F59E0B',
+                        darkGold: '#D97706',
+                        bronze: '#CD853F',
+                        deepRed: '#DC2626',
+                        warmBrown: '#8B4513',
+                        richBlack: '#1F1F1F'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1F1F1F 0%, #8B4513 50%, #D97706 100%);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #F59E0B 0%, #CD853F 100%);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .slide-in-left {
+            animation: slideInLeft 1s ease-out;
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        .slide-in-right {
+            animation: slideInRight 1s ease-out;
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .pattern-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23F59E0B' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 min-h-screen">
+    <!-- Configuração do modo escuro -->
+    <script>
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+    </script>
+
+    <!-- Header Hero -->
+    <header class="gradient-bg text-white relative overflow-hidden">
+        <div class="pattern-bg absolute inset-0 opacity-20"></div>
+        <div class="container mx-auto px-4 py-16 md:py-24 relative z-10">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 fade-in text-shadow">
+                    ✊🏿 Consciência Negra
+                </h1>
+                <p class="text-xl md:text-3xl mb-8 fade-in text-shadow opacity-90">
+                    20 de Novembro - Celebrando a História, Cultura e Resistência
+                </p>
+                <div class="fade-in">
+                    <span class="inline-block bg-gold px-6 py-3 rounded-full text-richBlack font-bold text-lg">
+                        Zumbi dos Palmares Vive! 🇧🇷
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-gray-50 dark:from-gray-900 to-transparent"></div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12 max-w-7xl">
+        <!-- Introdução -->
+        <section class="text-center mb-20 fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 dark:text-white mb-8">
+                Um Dia de Reflexão e Celebração
+            </h2>
+            <p class="text-xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                O Dia da Consciência Negra é uma data para reconhecer e valorizar a contribuição fundamental 
+                da população negra na formação da sociedade brasileira, além de promover reflexões sobre 
+                igualdade racial e combate ao racismo.
+            </p>
+        </section>
+
+        <!-- Por que 20 de Novembro -->
+        <section class="mb-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="slide-in-left">
+                    <h3 class="text-3xl font-bold text-gray-800 dark:text-white mb-6">
+                        📅 Por que 20 de Novembro?
+                    </h3>
+                    <div class="space-y-6">
+                        <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                            O <strong class="text-gold">20 de novembro</strong> marca a morte de <strong>Zumbi dos Palmares</strong> (1655-1695), 
+                            símbolo máximo de resistência contra a escravidão no Brasil.
+                        </p>
+                        <div class="bg-gradient-to-r from-warmBrown to-bronze p-6 rounded-xl text-white">
+                            <h4 class="text-xl font-bold mb-3">🏰 Quilombo dos Palmares</h4>
+                            <p class="text-sm leading-relaxed">
+                                Localizado na Serra da Barriga (atual Alagoas), foi o maior quilombo do Brasil, 
+                                chegando a abrigar mais de 30 mil pessoas e resistindo por quase 100 anos.
+                            </p>
+                        </div>
+                        <div class="bg-gold p-4 rounded-lg">
+                            <p class="text-richBlack font-semibold text-center">
+                                "Prefiro morrer livre do que viver escravo" - Zumbi dos Palmares
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slide-in-right">
+                    <div class="bg-gradient-to-br from-richBlack to-warmBrown rounded-xl p-8 text-white text-center">
+                        <div class="text-6xl mb-4">👑</div>
+                        <h4 class="text-2xl font-bold mb-4">Zumbi dos Palmares</h4>
+                        <div class="space-y-3 text-left">
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">📍</span>
+                                <span>Nasceu em 1655, na Serra da Barriga, Alagoas</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">⚔️</span>
+                                <span>Líder militar e político do Quilombo dos Palmares</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">🛡️</span>
+                                <span>Símbolo de resistência contra a opressão</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">💀</span>
+                                <span>Morreu em 20 de novembro de 1695</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cultura Afro-Brasileira -->
+        <section class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-800 dark:text-white mb-12 text-center">
+                🎨 Riqueza da Cultura Afro-Brasileira
+            </h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 hover-scale border-t-4 border-deepRed">
+                    <div class="text-4xl mb-4 text-center">🥁</div>
+                    <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-3 text-center">Música</h4>
+                    <ul class="text-gray-600 dark:text-gray-300 text-sm space-y-2">
+                        <li>• Samba e suas variações</li>
+                        <li>• Capoeira e suas cantigas</li>
+                        <li>• Afoxé e candomblé</li>
+                        <li>• Funk, rap e hip-hop</li>
+                        <li>• Bossa nova e MPB</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 hover-scale border-t-4 border-gold">
+                    <div class="text-4xl mb-4 text-center">🍲</div>
+                    <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-3 text-center">Culinária</h4>
+                    <ul class="text-gray-600 dark:text-gray-300 text-sm space-y-2">
+                        <li>• Feijoada - prato nacional</li>
+                        <li>• Acarajé e vatapá</li>
+                        <li>• Moqueca capixaba</li>
+                        <li>• Bobó de camarão</li>
+                        <li>• Cocada e quindim</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 hover-scale border-t-4 border-bronze">
+                    <div class="text-4xl mb-4 text-center">🎭</div>
+                    <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-3 text-center">Arte & Dança</h4>
+                    <ul class="text-gray-600 dark:text-gray-300 text-sm space-y-2">
+                        <li>• Capoeira - luta e arte</li>
+                        <li>• Frevo e maracatu</li>
+                        <li>• Jongo e tambor de crioula</li>
+                        <li>• Arte sacra barroca</li>
+                        <li>• Grafite e arte urbana</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 hover-scale border-t-4 border-warmBrown">
+                    <div class="text-4xl mb-4 text-center">🙏🏿</div>
+                    <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-3 text-center">Religiões</h4>
+                    <ul class="text-gray-600 dark:text-gray-300 text-sm space-y-2">
+                        <li>• Candomblé</li>
+                        <li>• Umbanda</li>
+                        <li>• Quimbanda</li>
+                        <li>• Batuque</li>
+                        <li>• Sincretismo religioso</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personalidades Negras Importantes -->
+        <section class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-800 dark:text-white mb-12 text-center">
+                ⭐ Grandes Personalidades Negras Brasileiras
+            </h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Personalidade 1 -->
+                <div class="bg-gradient-to-br from-gold to-darkGold rounded-xl p-6 text-richBlack hover-scale">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">✍🏿</div>
+                        <h4 class="text-xl font-bold mb-2">Machado de Assis</h4>
+                        <p class="text-sm font-medium mb-3">(1839-1908)</p>
+                        <p class="text-sm leading-relaxed">
+                            Maior escritor brasileiro, fundador da Academia Brasileira de Letras. 
+                            Autor de "Dom Casmurro" e "O Cortiço".
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Personalidade 2 -->
+                <div class="bg-gradient-to-br from-deepRed to-red-700 rounded-xl p-6 text-white hover-scale">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">👨🏿‍⚖️</div>
+                        <h4 class="text-xl font-bold mb-2">Joaquim Barbosa</h4>
+                        <p class="text-sm font-medium mb-3">(1954-presente)</p>
+                        <p class="text-sm leading-relaxed">
+                            Primeiro presidente negro do STF, conduziu o julgamento do 
+                            Mensalão. Símbolo da representatividade no Judiciário.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Personalidade 3 -->
+                <div class="bg-gradient-to-br from-warmBrown to-amber-800 rounded-xl p-6 text-white hover-scale">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">👩🏿‍💼</div>
+                        <h4 class="text-xl font-bold mb-2">Antonieta de Barros</h4>
+                        <p class="text-sm font-medium mb-3">(1901-1952)</p>
+                        <p class="text-sm leading-relaxed">
+                            Primeira deputada negra do Brasil, professora e jornalista. 
+                            Pioneira na luta por direitos das mulheres negras.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Personalidade 4 -->
+                <div class="bg-gradient-to-br from-purple-600 to-purple-800 rounded-xl p-6 text-white hover-scale">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">🎤</div>
+                        <h4 class="text-xl font-bold mb-2">Elza Soares</h4>
+                        <p class="text-sm font-medium mb-3">(1930-2022)</p>
+                        <p class="text-sm leading-relaxed">
+                            "A voz do milênio", cantora que quebrou barreiras sociais 
+                            e raciais na música brasileira.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Personalidade 5 -->
+                <div class="bg-gradient-to-br from-green-600 to-green-800 rounded-xl p-6 text-white hover-scale">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">⚽</div>
+                        <h4 class="text-xl font-bold mb-2">Pelé</h4>
+                        <p class="text-sm font-medium mb-3">(1940-2022)</p>
+                        <p class="text-sm leading-relaxed">
+                            O Rei do Futebol, tricampeão mundial. Embaixador global 
+                            do Brasil e símbolo de superação.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Personalidade 6 -->
+                <div class="bg-gradient-to-br from-pink-600 to-pink-800 rounded-xl p-6 text-white hover-scale">
+                    <div class="text-center">
+                        <div class="text-4xl mb-3">👩🏿‍🎨</div>
+                        <h4 class="text-xl font-bold mb-2">Tarsila do Amaral</h4>
+                        <p class="text-sm font-medium mb-3">(1886-1973)</p>
+                        <p class="text-sm leading-relaxed">
+                            Pintora modernista, uma das principais figuras da 
+                            Semana de Arte Moderna de 1922.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dados sobre Desigualdade Racial -->
+        <section class="mb-20">
+            <div class="bg-gradient-to-r from-richBlack to-gray-800 rounded-xl p-8 text-white">
+                <h3 class="text-3xl font-bold mb-8 text-center">
+                    📊 Realidade Brasileira - Dados sobre Desigualdade Racial
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-gold mb-2">56%</div>
+                        <p class="text-sm opacity-90">da população brasileira se declara preta ou parda</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-deepRed mb-2">2,7x</div>
+                        <p class="text-sm opacity-90">maior chance de uma pessoa negra ser vítima de homicídio</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-bronze mb-2">R$ 1.608</div>
+                        <p class="text-sm opacity-90">diferença salarial média entre brancos e negros</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-gold mb-2">18%</div>
+                        <p class="text-sm opacity-90">de negros no ensino superior vs 36% de brancos</p>
+                    </div>
+                </div>
+                <div class="mt-8 p-4 bg-white bg-opacity-10 rounded-lg text-center">
+                    <p class="text-sm italic">
+                        Fonte: IBGE, Atlas da Violência 2023, PNAD Contínua
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leis e Conquistas -->
+        <section class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-800 dark:text-white mb-12 text-center">
+                ⚖️ Conquistas Legais e Direitos
+            </h3>
+            <div class="space-y-8">
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 border-l-4 border-gold">
+                    <div class="flex items-start">
+                        <div class="text-3xl mr-4">📜</div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                Lei 10.639/03 - Ensino de História Africana
+                            </h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                Torna obrigatório o ensino da história e cultura afro-brasileira nas escolas, 
+                                valorizando a contribuição africana para a formação do povo brasileiro.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 border-l-4 border-deepRed">
+                    <div class="flex items-start">
+                        <div class="text-3xl mr-4">🎓</div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                Lei de Cotas (12.711/12)
+                            </h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                Reserva 50% das vagas em universidades federais para estudantes de escolas públicas, 
+                                com subcotas para pretos, pardos e indígenas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 border-l-4 border-warmBrown">
+                    <div class="flex items-start">
+                        <div class="text-3xl mr-4">⚖️</div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                Lei 7.716/89 - Crime de Racismo
+                            </h4>
+                            <p class="text-gray-600 dark:text-gray-300">
+                                Define os crimes resultantes de preconceito de raça ou cor, 
+                                estabelecendo punições para atos discriminatórios.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Promover Igualdade Racial -->
+        <section class="mb-20">
+            <div class="gold-gradient rounded-xl p-8 text-richBlack">
+                <h3 class="text-3xl font-bold mb-8 text-center">
+                    🤝 Como Promover a Igualdade Racial
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white bg-opacity-80 rounded-lg p-4">
+                        <div class="text-2xl mb-3">📚</div>
+                        <h4 class="font-bold mb-2">Eduque-se</h4>
+                        <p class="text-sm">
+                            Leia sobre história africana, autores negros e questões raciais.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white bg-opacity-80 rounded-lg p-4">
+                        <div class="text-2xl mb-3">🗣️</div>
+                        <h4 class="font-bold mb-2">Fale sobre</h4>
+                        <p class="text-sm">
+                            Promova diálogos sobre racismo em família, escola e trabalho.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white bg-opacity-80 rounded-lg p-4">
+                        <div class="text-2xl mb-3">💼</div>
+                        <h4 class="font-bold mb-2">Apoie negócios</h4>
+                        <p class="text-sm">
+                            Prefira empresas e profissionais negros em suas escolhas.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white bg-opacity-80 rounded-lg p-4">
+                        <div class="text-2xl mb-3">🚫</div>
+                        <h4 class="font-bold mb-2">Combata o racismo</h4>
+                        <p class="text-sm">
+                            Denuncie atos racistas e não seja omisso diante da discriminação.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white bg-opacity-80 rounded-lg p-4">
+                        <div class="text-2xl mb-3">📺</div>
+                        <h4 class="font-bold mb-2">Consuma cultura</h4>
+                        <p class="text-sm">
+                            Valorize filmes, música, livros e arte produzidos por pessoas negras.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white bg-opacity-80 rounded-lg p-4">
+                        <div class="text-2xl mb-3">👨‍👩‍👧‍👦</div>
+                        <h4 class="font-bold mb-2">Eduque crianças</h4>
+                        <p class="text-sm">
+                            Ensine às crianças sobre diversidade e respeito às diferenças.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frases Inspiradoras -->
+        <section class="mb-20">
+            <h3 class="text-3xl font-bold text-gray-800 dark:text-white mb-12 text-center">
+                💭 Palavras que Inspiram
+            </h3>
+            <div class="space-y-8">
+                <blockquote class="bg-gradient-to-r from-richBlack to-warmBrown text-white p-6 rounded-xl text-center">
+                    <p class="text-lg italic mb-4">
+                        "Não nasci para ser apenas mais um na história, e sim para fazer história."
+                    </p>
+                    <cite class="text-gold font-semibold">- Steve Biko</cite>
+                </blockquote>
+                
+                <blockquote class="bg-gradient-to-r from-deepRed to-red-700 text-white p-6 rounded-xl text-center">
+                    <p class="text-lg italic mb-4">
+                        "A liberdade é conquistada a ferro e fogo."
+                    </p>
+                    <cite class="text-gold font-semibold">- Luiza Mahin</cite>
+                </blockquote>
+                
+                <blockquote class="bg-gradient-to-r from-bronze to-amber-700 text-white p-6 rounded-xl text-center">
+                    <p class="text-lg italic mb-4">
+                        "Ser negro é uma atitude mental, uma forma de olhar o mundo."
+                    </p>
+                    <cite class="text-gold font-semibold">- Abdias do Nascimento</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center">
+            <div class="bg-gradient-to-r from-gold to-darkGold rounded-xl p-8 text-richBlack">
+                <h3 class="text-3xl font-bold mb-6">
+                    ✊🏿 Juntos por uma Sociedade mais Justa
+                </h3>
+                <p class="text-lg mb-8 max-w-3xl mx-auto">
+                    O Dia da Consciência Negra não é apenas uma data comemorativa, mas um convite à reflexão e ação. 
+                    Cada um de nós tem um papel fundamental na construção de uma sociedade verdadeiramente igualitária.
+                </p>
+                <div class="grid md:grid-cols-4 gap-4 text-center">
+                    <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                        <div class="text-2xl mb-2">🏫</div>
+                        <p class="font-semibold text-sm">Educação Antirracista</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                        <div class="text-2xl mb-2">⚖️</div>
+                        <p class="font-semibold text-sm">Igualdade de Direitos</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                        <div class="text-2xl mb-2">🤝</div>
+                        <p class="font-semibold text-sm">Respeito à Diversidade</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 rounded-lg p-4">
+                        <div class="text-2xl mb-2">💪🏿</div>
+                        <p class="font-semibold text-sm">Representatividade</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-8">
+                <h3 class="text-2xl font-bold mb-4">
+                    Consciência Negra - 20 de Novembro
+                </h3>
+                <p class="text-lg opacity-90 mb-6">
+                    "A verdadeira liberdade é a ausência de preconceito"
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="font-bold mb-3">🏛️ Instituições Importantes</h4>
+                    <ul class="text-sm space-y-1 opacity-90">
+                        <li>Fundação Palmares</li>
+                        <li>SEPPIR</li>
+                        <li>Movimento Negro Unificado</li>
+                        <li>Instituto Luiz Gama</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-3">📱 Canais de Denúncia</h4>
+                    <ul class="text-sm space-y-1 opacity-90">
+                        <li>Disque 100 - Direitos Humanos</li>
+                        <li>Ouvidoria Nacional</li>
+                        <li>Ministério Público</li>
+                        <li>Delegacias especializadas</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-3">📚 Para saber mais</h4>
+                    <ul class="text-sm space-y-1 opacity-90">
+                        <li>Centro de Estudos Africanos</li>
+                        <li>Biblioteca Virtual Afro-brasileira</li>
+                        <li>Museu Afro Brasil</li>
+                        <li>Instituto Steve Biko</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-sm opacity-90 border-t border-white border-opacity-20 pt-8">
+                <p>
+                    ✊🏿 "Enquanto houver racismo, nosso trabalho não estará terminado" - Nelson Mandela
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll suave -->
+    <script>
+        // Adiciona animações quando elementos entram na viewport
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observar todos os elementos com animação
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
